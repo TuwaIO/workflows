@@ -1,5 +1,5 @@
 # Privacy Policy
-Last Updated: November 28, 2026
+Last Updated: November 29, 2026
 
 This Privacy Policy describes how FOP Tkach Oleksandr ("we," "us," or "our") collects, uses, and protects your information when you use the unified TUWA ecosystem, which includes the main site [tuwa.io](https://tuwa.io/), the showcase at [demo.tuwa.io](https://demo.tuwa.io/), the Quasar dashboard at [quasar.tuwa.io](https://quasar.tuwa.io/), the demo shop at [cosmos-shop.tuwa.io](https://cosmos-shop.tuwa.io/), the documentation at [docs.tuwa.io](https://docs.tuwa.io/) and [stories.tuwa.io](https://stories.tuwa.io/), and our open-source npm packages (Orbit Utils, SIWX, Satellite Connect, Pulsar, Nova UI Kit, the TUWA SDK and the Quasar SDK).
 
@@ -25,7 +25,7 @@ We utilize robust RPC infrastructure to process blockchain requests. Organizatio
 Most Web3 operations occur locally on your client device using Local Storage (for example, by Pulsar and Satellite Connect). Any data transmitted to Quasar Cloud is protected using industry-standard security measures, including transport layer security (TLS) and access controls that scope every record to its organization.
 
 ## 6. Your Privacy Rights
-You may request access to and correction or deletion of personal data associated with your account, subject to applicable law, including legal retention obligations and exceptions (Regulation (EU) 2016/679, Articles 15 and 17). Where the law gives you these rights, you may also ask us to restrict or stop processing, object to processing based on our legitimate interests, and receive your data in a portable format. To exercise these rights, please contact us at [admin@tuwa.io](mailto:admin@tuwa.io). Immutable on-chain data cannot be deleted by us.
+You may request access to and correction or deletion of personal data associated with your account, subject to applicable law, including legal retention obligations and exceptions (Regulation (EU) 2016/679, Articles 15 and 17). Where the law gives you these rights, you may also ask us to restrict or stop processing, object to processing based on our legitimate interests, and receive your data in a portable format. To exercise these rights, please contact us at [admin@tuwa.io](mailto:admin@tuwa.io). We cannot delete data recorded on a public blockchain.
 
 ## 7. Additional Privacy Information
 For personal data within the scope of applicable data-protection law, this section gives our purposes and legal bases, retention periods, recipients and international transfers, and how to complain to a supervisory authority (Regulation (EU) 2016/679, Articles 13 and 14).
