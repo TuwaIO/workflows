@@ -71,13 +71,12 @@ For personal data within the scope of applicable data-protection law, this secti
 - Resend: delivery of emails.
 - Sentry (Functional Software): error monitoring of the Quasar dashboard and engine.
 - Alchemy: blockchain reads of the Quasar dashboard, such as the ENS name of the wallet you connect.
-- GitHub: a private repository on GitHub keeps the log of the teams we consider writing to and our notes on their code.
 - UptimeRobot (UptimeRobot s.r.o., Slovakia): monitoring the availability of our sites and services from its own servers. It receives no data about you: our status page at [tuwa.io/status](https://tuwa.io/status) reads its results on the tuwa.io server, and your browser does not contact UptimeRobot.
 
 Providers that an organization sets up for its apps, such as its own RPC endpoint or its Alchemy, QuickNode, Pimlico or Gelato key, receive data on that organization's instruction and under its own agreement with them (Section 4). We may also disclose data where the law requires it.
 
 **International transfers.** We are established in Ukraine and collect your data directly from you. The Quasar Cloud servers are in the Netherlands. Several providers above are established or process data in the United States or in other countries outside the European Economic Area. Where the GDPR requires a safeguard for such a transfer, these are the safeguards in the providers' terms:
-- Cloudflare, Vercel, Resend, Sentry and GitHub: their certification under the EU-U.S. Data Privacy Framework.
+- Cloudflare, Vercel, Resend and Sentry: their certification under the EU-U.S. Data Privacy Framework.
 - HostHatch: the standard contractual clauses in its data processing addendum, for any access to our servers from outside the European Economic Area.
 - Alchemy: the standard contractual clauses in its data processing addendum.
 
