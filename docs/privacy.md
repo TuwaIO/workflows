@@ -1,7 +1,7 @@
 # Privacy Policy
 Last Updated: November 29, 2026
 
-This Privacy Policy describes how FOP Tkach Oleksandr ("we," "us," or "our") collects, uses, and protects your information when you use the unified TUWA ecosystem, which includes the main site [tuwa.io](https://tuwa.io/), the showcase at [demo.tuwa.io](https://demo.tuwa.io/), the Quasar dashboard at [quasar.tuwa.io](https://quasar.tuwa.io/), the demo shop at [cosmos-shop.tuwa.io](https://cosmos-shop.tuwa.io/), the documentation at [docs.tuwa.io](https://docs.tuwa.io/) and [stories.tuwa.io](https://stories.tuwa.io/), and our open-source npm packages (Orbit Utils, SIWX, Satellite Connect, Pulsar, Nova UI Kit, the TUWA SDK and the Quasar SDK).
+This Privacy Policy describes how FOP Tkach Oleksandr ("we," "us," or "our") collects, uses, and protects your information when you use the unified TUWA ecosystem, which includes the main site [tuwa.io](https://tuwa.io/), the showcase at [demo.tuwa.io](https://demo.tuwa.io/), the Quasar dashboard at [quasar.tuwa.io](https://quasar.tuwa.io/), the public sandbox of Quasar Community Edition at [community-stg.tuwa.io](https://community-stg.tuwa.io/), the demo shop at [cosmos-shop.tuwa.io](https://cosmos-shop.tuwa.io/), the documentation at [docs.tuwa.io](https://docs.tuwa.io/), [payments.docs.tuwa.io](https://payments.docs.tuwa.io/) and [stories.tuwa.io](https://stories.tuwa.io/), and our open-source npm packages (Orbit Utils, SIWX, Satellite Connect, Pulsar, Nova UI Kit, the TUWA SDK and the Quasar SDK).
 
 ## 1. Open Source Ecosystem & Transparency
 The core logical layers of TUWA are open-source and publicly available on [GitHub](https://github.com/TuwaIO). Our npm packages (`@tuwaio/orbit-*`, `@tuwaio/satellite-*`, `@tuwaio/pulsar-*`, `@tuwaio/nova-*`, `@tuwaio/siwx-*`, `@tuwaio/sdk` and the network add-ons) run in your own app and send no data to us unless you connect them to Quasar Cloud: the Quasar SDK, the Payments SDK and Nova Payments send it what Quasar Cloud needs, as their documentation describes. Quasar Community Edition runs on your own servers and sends no data to us either. We encourage you to review our [Documentation](https://docs.tuwa.io) to fully understand how data flows within these headless and UI-agnostic modules.
@@ -69,20 +69,27 @@ For personal data within the scope of applicable data-protection law, this secti
 - Backups: deleted data can remain in our encrypted database backups for up to 8 days.
 
 **Recipients and processors.** We share personal data only with providers that help us run the ecosystem, and only the data each one needs:
-- HostHatch: the servers of Quasar Cloud (production and staging) in Amsterdam, the Netherlands.
+- HostHatch: the servers of Quasar Cloud (production and staging) and of the Quasar Community Edition sandbox in Amsterdam, the Netherlands.
 - Cloudflare: network, security and DNS for every site; storage of backups and files (R2); forwarding of email sent to our addresses.
 - Google: email sent to our addresses, such as hello@tuwa.io and admin@tuwa.io, is kept in a Gmail mailbox that Google provides under its own terms.
 - Vercel: hosting of tuwa.io, the documentation sites, demo.tuwa.io, cosmos-shop.tuwa.io and stories.tuwa.io.
 - Resend: delivery of emails.
-- Alchemy: blockchain reads of the Quasar dashboard, such as the ENS name of the wallet you connect.
+- Alchemy: blockchain reads of the Quasar dashboard, of the Quasar Community Edition sandbox and of the demos on our sites, such as the balances, the transactions and the ENS name of the wallet you connect.
+- Public RPC endpoints of the networks: when Alchemy does not answer or does not serve a network, and always on stories.tuwa.io, payments.docs.tuwa.io and in the sandbox, your browser reads the network through its public endpoint (for Solana mainnet in the Quasar dashboard, our server asks it instead). Such an endpoint is run by a third party that receives the address of your wallet and, when your browser asks it, your IP address. We have no agreement with these operators.
+- Safe: when you open one of our sites inside Safe{Wallet}, the page asks the Safe Transaction Service about the transactions of your Safe.
+- Pimlico: the sponsored-transaction example of the demo on tuwa.io sends the operation of your smart account to Pimlico.
+- GitHub: the icon gallery of stories.tuwa.io loads the icons it does not bundle from GitHub, which receives your IP address.
 - UptimeRobot (UptimeRobot s.r.o., Slovakia): monitoring the availability of our sites and services from its own servers. It receives no data about you: our status page at [tuwa.io/status](https://tuwa.io/status) reads its results on the tuwa.io server, and your browser does not contact UptimeRobot.
+
+**The Quasar Community Edition sandbox.** At community-stg.tuwa.io anyone can try Quasar Community Edition with a shared sign-in. Everything entered there is visible to other visitors, so do not enter real keys or personal data. The data entered there is deleted every day at 03:00 UTC. The sandbox runs on our staging server, so its logs, including the lines of a failed reset or update of the sandbox, are kept like our other server logs (see "Server logs" under Retention). Its server reads the networks through Alchemy and their public endpoints and tracks Safe transactions through the Safe Transaction Service; it asks GoPlus or Pimlico only with a key that a visitor enters for an app.
 
 Providers that an organization sets up for its apps, such as its own RPC endpoint or its Alchemy, QuickNode or Pimlico key, receive data on that organization's instruction and under its own agreement with them (Section 4). We may also disclose data where the law requires it.
 
 **International transfers.** We are established in Ukraine and collect your data directly from you. The Quasar Cloud servers are in the Netherlands. Several providers above are established or process data in the United States or in other countries outside the European Economic Area. Where the GDPR requires a safeguard for such a transfer, these are the safeguards in the providers' terms:
-- Cloudflare, Google, Vercel and Resend: their certification under the EU-U.S. Data Privacy Framework.
+- Cloudflare, Google, Vercel, Resend and GitHub: their certification under the EU-U.S. Data Privacy Framework.
 - HostHatch: the standard contractual clauses in its data processing addendum, for any access to our servers from outside the European Economic Area.
 - Alchemy: the standard contractual clauses in its data processing addendum.
+- Public RPC endpoints and the Safe Transaction Service: run by third parties in several countries; your browser, or the server of the sandbox, contacts them directly when you use the features above, and we have no agreement with them that would provide a transfer safeguard.
 
 You can ask us at [admin@tuwa.io](mailto:admin@tuwa.io) which safeguard applies to a particular provider.
 
