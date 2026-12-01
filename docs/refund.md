@@ -1,5 +1,5 @@
 # Refund Policy
-Last Updated: November 28, 2026
+Last Updated: December 1, 2026
 
 This Refund Policy explains when and how FOP Tkach Oleksandr ("we," "us," or "our") refunds payments for Quasar Cloud quota ("Quota") bought in the Quasar dashboard at [quasar.tuwa.io](https://quasar.tuwa.io/). It is part of our [Terms of Service](https://tuwa.io/terms). Quasar Cloud and its Quota are sold only to businesses (Terms of Service, Section 1). Our open-source npm packages and Quasar Community Edition are free, so there is nothing to refund for them. Refunds that a merchant sends to its buyers through Quasar Payments are not covered by this policy: they are between the merchant and its buyer.
 
@@ -52,7 +52,7 @@ We answer voluntary-policy requests within 5 business days. We email you when we
 ## 8. Limits
 - One voluntary-policy refund request per top-up.
 - We may decline voluntary-policy refunds to an organization that repeatedly buys and refunds Quota (more than 2 refunds within 90 days).
-- We do not send a refund where applicable law, including sanctions, does not allow the payment. Where a refund cannot lawfully be sent the way you paid, contact us to resolve any refund owed by a legally permissible means.
+- We do not send a refund where applicable law, including sanctions, does not allow the payment, or to a wallet that our AML screening blocks. Where a refund cannot be sent the way you paid, contact us to resolve any refund owed by a legally permissible means.
 - **Disputes.** We ask you to contact us before you dispute a payment with your bank: a refund under this policy is usually faster. This is a request, not a condition. While a dispute about a top-up is open, we do not approve or send a voluntary refund for it, so that the payment is never returned twice. We handle your refund request after the dispute ends, keeping the date you made it (Section 2): if the dispute returned the whole payment to you, the request is closed; if it returned part of it, we deduct that part from the refund. If a dispute returns the payment to you, the units of that top-up are removed from your balance as far as they are unused.
 
 These limits do not exclude non-waivable rights (Section 9).
