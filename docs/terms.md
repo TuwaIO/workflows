@@ -1,5 +1,5 @@
 # Terms of Service
-Last Updated: November 28, 2026
+Last Updated: December 2, 2026
 
 Welcome to TUWA! These Terms of Service ("Terms") govern your access to and use of the websites located at [tuwa.io](https://tuwa.io/), [demo.tuwa.io](https://demo.tuwa.io/) and [cosmos-shop.tuwa.io](https://cosmos-shop.tuwa.io/), the documentation at [docs.tuwa.io](https://docs.tuwa.io/), the project documentation sites on subdomains of docs.tuwa.io, [stories.tuwa.io](https://stories.tuwa.io/), the Quasar dashboard located at [quasar.tuwa.io](https://quasar.tuwa.io/), our open-source npm packages (Orbit Utils, SIWX, Satellite Connect, Pulsar, Nova UI Kit, the TUWA SDK and the Quasar SDK) and Quasar Community Edition (collectively, the "Ecosystem"), provided by FOP Tkach Oleksandr. By accessing the Ecosystem, you agree to be bound by these Terms.
 
@@ -10,7 +10,7 @@ Our npm packages (Orbit Utils, SIWX, Satellite Connect, Pulsar, Nova UI Kit, the
 
 **Sanctions.** You may not use Quasar Cloud if you, or the organization you act for, are subject to sanctions of Ukraine, the European Union, the United States, the United Kingdom or the United Nations, or if your use of Quasar Cloud would breach such sanctions. We may suspend or close access that breaks this rule.
 
-**Countries.** We do not sell quota to organizations in Russia, Belarus, Iran, North Korea, Syria or Cuba.
+**Countries.** We do not sell quota to organizations in Russia, Belarus, Iran, North Korea, Syria or Cuba. We also refuse an acceptance of the Data Processing Addendum, and an organization's first live app, when the request comes from an internet address in Russia, Belarus, Iran, North Korea or Cuba.
 
 ## 2. "As Is" and "As Available"
 The Sites, Quasar, and the Software are provided on an "AS IS" and "AS AVAILABLE" basis, without any warranties of any kind, either express or implied, including, but not limited to, implied warranties of merchantability, fitness for a particular purpose, or non-infringement, to the extent permitted by applicable law. You use them at your sole risk.
