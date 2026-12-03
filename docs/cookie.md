@@ -1,5 +1,5 @@
 # Cookie Policy
-Last Updated: November 28, 2026
+Last Updated: December 3, 2026
 
 This Cookie Policy explains how the TUWA ecosystem—including [tuwa.io](https://tuwa.io/), [demo.tuwa.io](https://demo.tuwa.io/), [cosmos-shop.tuwa.io](https://cosmos-shop.tuwa.io/), the documentation sites and the [Quasar dashboard](https://quasar.tuwa.io)—uses cookies, Local Storage and similar browser storage to provide you with a secure, multi-chain Web3 experience.
 
@@ -14,7 +14,7 @@ We use session cookies for authorization where login is offered: in the Quasar d
 - **Demo shop ([cosmos-shop.tuwa.io](https://cosmos-shop.tuwa.io)):** A demo of Quasar Payments: its products are paid with tokens of test networks. With your first order it sets a cookie with a random visitor ID, by which it shows you your orders, until 30 days after your last order. Local Storage keeps the theme you choose and your cart and, when you pay, the wallet, payment and transaction state described in Sections 3 and 4.
 - **Documentation ([docs.tuwa.io](https://docs.tuwa.io) and the project sites on subdomains of docs.tuwa.io, other than the component explorer at payments.docs.tuwa.io):** Use no cookies. Local Storage keeps the theme and the language you choose, the tab you pick in the guides, such as EVM or Solana, the package manager you pick for the install commands and the client you pick for the examples of the Quasar API reference. The [Playground](https://docs.tuwa.io/playground) runs on simulated wallets: while you use it, it keeps the simulated connection, sign-in and transactions as described in Section 4.
 - **Status page ([tuwa.io/status](https://tuwa.io/status)):** Our own page. The tuwa.io server reads the status of our services from UptimeRobot, so the page and the status badge on [tuwa.io](https://tuwa.io) set no cookies or browser storage of their own and your browser does not contact UptimeRobot.
-- **Component explorers ([stories.tuwa.io](https://stories.tuwa.io) and [payments.docs.tuwa.io](https://payments.docs.tuwa.io)):** Use no cookies. If you switch the theme or the language, they keep your choice in Session Storage until you close the tab, together with the layout of the explorer. If you connect a wallet, or use the read-only Impersonate mode of stories.tuwa.io, they keep the storage described in Sections 3 and 4.
+- **Component explorers ([stories.tuwa.io](https://stories.tuwa.io) and [payments.docs.tuwa.io](https://payments.docs.tuwa.io)):** Use no cookies. Session Storage keeps the layout of the explorer and, if you switch them, the theme and the language you choose, until you close the tab. If you connect a wallet, or use the read-only Impersonate mode of stories.tuwa.io, they keep the storage described in Sections 3 and 4.
 
 Both Quasar dashboards require session cookies to function. If you instruct your browser to refuse these cookies, you will not be able to log into or use either dashboard.
 
