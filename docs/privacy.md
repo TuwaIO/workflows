@@ -1,5 +1,5 @@
 # Privacy Policy
-Last Updated: December 2, 2026
+Last Updated: December 9, 2026
 
 This Privacy Policy describes how FOP Tkach Oleksandr ("we," "us," or "our") collects, uses, and protects your information when you use the unified TUWA ecosystem, which includes the main site [tuwa.io](https://tuwa.io/), the showcase at [demo.tuwa.io](https://demo.tuwa.io/), the Quasar dashboard at [quasar.tuwa.io](https://quasar.tuwa.io/), the public sandbox of Quasar Community Edition at [community-stg.tuwa.io](https://community-stg.tuwa.io/), the demo shop at [cosmos-shop.tuwa.io](https://cosmos-shop.tuwa.io/), the documentation at [docs.tuwa.io](https://docs.tuwa.io/), [payments.docs.tuwa.io](https://payments.docs.tuwa.io/) and [stories.tuwa.io](https://stories.tuwa.io/), and our open-source npm packages (Orbit Utils, SIWX, Satellite Connect, Pulsar, Nova UI Kit, the TUWA SDK and the Quasar SDK).
 
@@ -75,8 +75,8 @@ For personal data within the scope of applicable data-protection law, this secti
 
 **Recipients and processors.** We share personal data only with providers that help us run the ecosystem, and only the data each one needs:
 - HostHatch: the servers of Quasar Cloud (production and staging) and of the Quasar Community Edition sandbox in Amsterdam, the Netherlands.
-- Cloudflare: network, security and DNS for every site; storage of backups and files (R2); forwarding of email sent to our addresses.
-- Google: email sent to our addresses, such as hello@tuwa.io and admin@tuwa.io, is kept in a Gmail mailbox that Google provides under its own terms.
+- Cloudflare: network, security and DNS for every site; storage of backups and files (R2).
+- Proton (Proton AG, Switzerland): email sent to our addresses, such as hello@tuwa.io and admin@tuwa.io, reaches us through its SimpleLogin service, which also sends our answers; both are kept in our Proton Mail mailbox.
 - Vercel: hosting of tuwa.io, the documentation sites, demo.tuwa.io, cosmos-shop.tuwa.io and stories.tuwa.io.
 - Resend: delivery of emails.
 - Alchemy: blockchain reads of the Quasar dashboard, of the Quasar Community Edition sandbox and of the demos on our sites, such as the balances, the transactions and the ENS name of the wallet you connect.
@@ -91,9 +91,10 @@ For personal data within the scope of applicable data-protection law, this secti
 Providers that an organization sets up for its apps, such as its own RPC endpoint or its Alchemy, QuickNode or Pimlico key, receive data on that organization's instruction and under its own agreement with them (Section 4). We may also disclose data where the law requires it.
 
 **International transfers.** We are established in Ukraine and collect your data directly from you. The Quasar Cloud servers are in the Netherlands. Several providers above are established or process data in the United States or in other countries outside the European Economic Area. Where the GDPR requires a safeguard for such a transfer, these are the safeguards in the providers' terms:
-- Cloudflare, Google, Vercel, Resend and GitHub: their certification under the EU-U.S. Data Privacy Framework.
+- Cloudflare, Vercel, Resend and GitHub: their certification under the EU-U.S. Data Privacy Framework.
 - HostHatch: the standard contractual clauses in its data processing addendum, for any access to our servers from outside the European Economic Area.
 - Alchemy: the standard contractual clauses in its data processing addendum.
+- Proton: the decision of the European Commission that Switzerland, where Proton AG is established, ensures an adequate level of protection. Proton keeps and forwards our email on its servers in Switzerland and in the European Economic Area.
 - Public RPC endpoints and the Safe Transaction Service: run by third parties in several countries; your browser, or the server of the sandbox, contacts them directly when you use the features above, and we have no agreement with them that would provide a transfer safeguard.
 
 You can ask us at [admin@tuwa.io](mailto:admin@tuwa.io) which safeguard applies to a particular provider.
