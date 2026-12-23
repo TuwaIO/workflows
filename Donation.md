@@ -1,18 +1,17 @@
-## Support TUWA 🤝
+# Support TUWA
 
-Thank you for considering supporting **Orbit Utils**, **SIWX**, **Satellite Connect**, **Pulsar**, **Nova UI Kit**, **Quasar** and the **TUWA SDK**!
+The `@tuwaio` packages and Quasar Community Edition are open source under Apache-2.0 and free to use. If they help you, you can send a donation.
 
-TUWA is an open-source (Apache-2.0) toolkit for self-custodial apps on EVM and Solana, built in the open by [Oleksandr Tkach](https://tuwa.io/team/oleksandr) without outside funding. Your support pays for the time to maintain the packages, answer questions and ship what is next on the [roadmap](https://tuwa.io/#roadmap), starting with native crypto payments in Quasar. Every contribution helps, whatever the size.
+A donation is a gift to the developer of TUWA. It buys nothing and gives you nothing in return: no support, no features, no quota and no say in the roadmap. TUWA is not a charity.
+
+- Do not send a donation if you are under sanctions, or if the money is not yours to give.
+- A transfer on a blockchain cannot be reversed. Check the network and the address first.
 
 ---
 
-## How You Can Support Us 🛠️
+## Where to Send It
 
-### 🪙 Cryptocurrency Donations
-
-Send a donation directly on any of these networks.
-
-#### 🔷 EVM Networks (Ethereum, Base, Arbitrum, Optimism, Polygon, BSC)
+### 🔷 EVM Networks (Ethereum, Base, Arbitrum, Optimism, Polygon, BSC)
 
 *Accepted tokens: ETH, USDC, USDT, DAI, and other ERC-20 tokens.*
 
@@ -20,7 +19,7 @@ Send a donation directly on any of these networks.
 0xB82D5b3056212434ff2936348aF4fA7491950189
 ```
 
-#### 🟣 Solana (SVM)
+### 🟣 Solana (SVM)
 
 *Accepted tokens: SOL, USDC, USDT (SPL).*
 
@@ -28,7 +27,7 @@ Send a donation directly on any of these networks.
 BkqTKFavDvtgsw5KrQWKgPiwYxSPQCtwY6ow3X3UF9UQ
 ```
 
-#### 🔴 Tron (TRC-20)
+### 🔴 Tron (TRC-20)
 
 *Best for USDT transfers.*
 
@@ -36,7 +35,7 @@ BkqTKFavDvtgsw5KrQWKgPiwYxSPQCtwY6ow3X3UF9UQ
 TQfyMQVovRmR4mgZyxqzkTuQHkH7ACurWK
 ```
 
-#### 💎 TON Network
+### 💎 TON Network
 
 *The Open Network.*
 
@@ -46,4 +45,4 @@ UQC7LdKT59QoDX1UGLJgDDy0Y6jV-elHYsPCe_iYvJFxCTMd
 
 ---
 
-**Thank you for supporting open-source Web3 tooling! 🚀**
+Thank you.
