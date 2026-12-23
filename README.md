@@ -1,7 +1,7 @@
 # TUWA Workflows & Community Standards
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/TuwaIO/workflows/main/preview/tuwa_preview.gif" alt="TUWA preview: the TUWA logo and the projects of its stack seen from the cockpit of a pixel spacecraft, with instruments for wallet connection, sign-in and transaction tracking" width="100%" />
+  <img src="https://raw.githubusercontent.com/TuwaIO/workflows/main/preview/tuwa_preview.gif" alt="The path of a payment in Quasar Payments: an invoice, the buyer's wallet, the on-chain check, a webhook to your server and the receipt. Then the nine TUWA projects" width="100%" />
 </div>
 
 ## About This Repository

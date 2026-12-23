@@ -33,14 +33,14 @@ import { fileURLToPath } from 'node:url';
 
 const SRC = dirname(fileURLToPath(import.meta.url));
 
-/** The video: a loop of 12 seconds on a grid of 320 × 180 units. */
-const DURATION = 12;
+/** The video: a loop of 20 seconds on a grid of 320 × 180 units. */
+const DURATION = 20;
 const MP4 = { scale: 4, fps: 25, name: 'tuwa_preview.mp4' };
 const GIF = { scale: 3, fps: 15, name: 'tuwa_preview.gif' };
 /** The banner: 688 × 231 units of 2px. */
 const BANNER = { scale: 2, name: 'preview-banner.png' };
 /** The moments of the contact sheet, in seconds. */
-const SHEET_TIMES = [0, 1.3, 1.8, 2.5, 3.6, 4.7, 6.1, 7.1, 8.3, 9.4, 10.6, 11.5];
+const SHEET_TIMES = [0, 1.6, 2.8, 3.9, 4.9, 7.8, 9.2, 11.1, 15.6, 16.8, 17.9, 19.5];
 
 const CHROME_PATHS = [
   process.env.CHROME,
